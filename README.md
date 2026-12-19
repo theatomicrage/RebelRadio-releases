@@ -1,1 +1,66 @@
-# RebelRadio-releases
+# RebelRadio
+
+Download music and videos from YouTube, SoundCloud and hundreds of other sites as MP3, M4A, FLAC, MP4 and more, with cover art and tags added for you.
+
+**[⬇ Download RebelRadio for Windows](https://github.com/theatomicrage/RebelRadio-releases/releases/latest/download/RebelRadio-win-Setup.exe)**
+
+[All versions and release notes](https://github.com/theatomicrage/RebelRadio-releases/releases)
+
+---
+
+## Install
+
+1. Download **[RebelRadio-win-Setup.exe](https://github.com/theatomicrage/RebelRadio-releases/releases/latest/download/RebelRadio-win-Setup.exe)**.
+2. Run it. RebelRadio installs just for you (no admin password needed) and opens when it's done.
+   You'll find it in the Start menu and on your desktop.
+3. **First run:** RebelRadio downloads the tools it uses (yt-dlp, FFmpeg and Deno, about 250 MB)
+   from their official sites. This happens once and takes a minute or two.
+
+### "Windows protected your PC"
+
+RebelRadio isn't code-signed yet, so Windows SmartScreen may warn you the first time.
+Click **More info**, then **Run anyway**.
+
+## Portable version (no install)
+
+Prefer not to install? Download
+**[RebelRadio-win-Portable.zip](https://github.com/theatomicrage/RebelRadio-releases/releases/latest/download/RebelRadio-win-Portable.zip)**,
+unzip it to a folder you can write to (Desktop, Documents or a USB stick, not Program Files) and run
+`RebelRadio.exe`. Settings, history and tools are kept in that folder, so you can move it to another PC.
+
+## Updates
+
+RebelRadio updates itself. New versions download quietly in the background and install the next time
+you close the app; a notification lets you restart right away instead. You can change this in
+**Tools & Updates**. yt-dlp, FFmpeg and Deno are kept up to date there too.
+
+## Requirements
+
+- Windows 10 (version 1809 or later) or Windows 11, 64-bit
+- Microsoft Edge WebView2 Runtime. It's already part of Windows 11 and up-to-date Windows 10;
+  if it's missing, RebelRadio tells you and links to Microsoft's download page.
+- An internet connection
+
+## Uninstall
+
+Open **Settings → Apps → Installed apps**, find **RebelRadio** and choose **Uninstall**.
+This also removes its settings, history and downloaded tools. Your downloaded music and videos are not touched.
+For the portable version, just delete its folder.
+
+## Problems?
+
+- **A download fails:** open **Tools & Updates** and update yt-dlp. Sites change often and a new yt-dlp usually fixes it.
+- **Something else:** [open an issue](https://github.com/theatomicrage/RebelRadio-releases/issues) and describe what happened.
+
+## Credits and licenses
+
+Developed by **Atomicrage** with [Claude Code](https://claude.com/claude-code).
+
+RebelRadio uses [yt-dlp](https://github.com/yt-dlp/yt-dlp), [FFmpeg](https://ffmpeg.org)
+([builds by BtbN](https://github.com/BtbN/FFmpeg-Builds)) and [Deno](https://deno.com), which it downloads
+from their official releases, plus [.NET](https://dotnet.microsoft.com), WebView2,
+[TagLibSharp](https://github.com/mono/taglib-sharp), [Velopack](https://velopack.io) and the
+Windows Community Toolkit. Full license texts are in `THIRD-PARTY-NOTICES.txt` next to the app
+(or **Settings → About → Third-party licenses**).
+
+Only download content you have the right to.
