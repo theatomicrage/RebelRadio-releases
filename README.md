@@ -8,6 +8,24 @@ Download music and videos from YouTube, SoundCloud and hundreds of other sites a
 
 ---
 
+## What's new in 1.0.1
+
+- **Smoother first run:** links you add while RebelRadio is still setting up its tools now wait
+  and download once setup finishes, instead of failing with "ffmpeg not found".
+- **Update notices:** with updates set to "Check and let me know", you now get a notification and
+  a note in the sidebar when a new version is out, with a button to download it.
+- **Safer preset sharing:** importing a preset file from someone else removes settings that could run
+  commands or read your browser cookies, and tells you which presets were changed.
+- **"Download again" in History** re-downloads only the tracks you picked from a playlist, not the whole playlist.
+- **Safer tool updates:** yt-dlp, FFmpeg and Deno are only installed after their checksum has been verified.
+- **Stability fixes:** the download queue keeps going if saving history fails, the log view no longer
+  glitches during downloads, and the tag editor always opens the files you clicked.
+
+Already using RebelRadio? It updates itself, so nothing to do. To get it right away, open
+**Tools & Updates**, click **Check now**, then **Download update**.
+
+---
+
 ## Install
 
 1. Download **[RebelRadio-win-Setup.exe](https://github.com/theatomicrage/RebelRadio-releases/releases/latest/download/RebelRadio-win-Setup.exe)**.
