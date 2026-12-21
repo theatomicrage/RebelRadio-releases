@@ -8,7 +8,18 @@ Download music and videos from YouTube, SoundCloud and hundreds of other sites a
 
 ---
 
-## What's new in 1.0.1
+## What's new in 1.1.0
+
+- **Choose from search results:** type a song name and pick from a list, with artwork, channel and length,
+  instead of always getting the top match. Select as many results as you like.
+- **Preview before you download:** press play next to a result to listen first. YouTube previews take
+  about 10 seconds to start.
+- **More places to search:** YouTube, YouTube Music and SoundCloud. Switch sites right in the results list.
+- **New Search settings:** set the default site and how many results to show, or go back to downloading
+  the top result right away.
+
+<details>
+<summary>What was new in 1.0.1</summary>
 
 - **Smoother first run:** links you add while RebelRadio is still setting up its tools now wait
   and download once setup finishes, instead of failing with "ffmpeg not found".
@@ -20,6 +31,8 @@ Download music and videos from YouTube, SoundCloud and hundreds of other sites a
 - **Safer tool updates:** yt-dlp, FFmpeg and Deno are only installed after their checksum has been verified.
 - **Stability fixes:** the download queue keeps going if saving history fails, the log view no longer
   glitches during downloads, and the tag editor always opens the files you clicked.
+
+</details>
 
 Already using RebelRadio? It updates itself, so nothing to do. To get it right away, open
 **Tools & Updates**, click **Check now**, then **Download update**.
@@ -45,6 +58,15 @@ Prefer not to install? Download
 **[RebelRadio-win-Portable.zip](https://github.com/theatomicrage/RebelRadio-releases/releases/latest/download/RebelRadio-win-Portable.zip)**,
 unzip it to a folder you can write to (Desktop, Documents or a USB stick, not Program Files) and run
 `RebelRadio.exe`. Settings, history and tools are kept in that folder, so you can move it to another PC.
+
+## Finding music
+
+- **Have a link?** Paste it on the **Download** page. You can add several, one per line.
+- **No link?** Type a song or artist name and click **Search**. Preview the results, tick the ones you want
+  and click **Download**.
+
+Search covers YouTube, YouTube Music and SoundCloud. For any other supported site, paste a link.
+Some SoundCloud tracks are copy-protected or only available as 30-second samples.
 
 ## Updates
 
